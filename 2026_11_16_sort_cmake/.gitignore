@@ -1,0 +1,7 @@
+build/
+build_ninja/
+build_visual_studio/
+cmake-build-*/
+lib/googletest/
+*.user
+.vs/
